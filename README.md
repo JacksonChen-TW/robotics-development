@@ -1,6 +1,6 @@
-# Robotics — CAVEDU 機器人開發文章實作（模擬版）
+# Robotics Development
 
-參考 blog.cavedu.com 最新機器人開發文章，依新到舊依序實作；無實機者做 Python 模擬／工具版並註明差異。第 9 篇（台灣機器人挑戰賽決賽報告）依指示跳過，編號保留原順序。
+機器人開發專案集：sim-to-real、Isaac Sim/ROS、Microduck、SO-101、Reachy Mini。無實機者為 Python 模擬／工具版。
 
 | # | 資料夾 | 主題 |
 |---|---|---|
