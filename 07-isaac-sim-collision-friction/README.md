@@ -1,6 +1,6 @@
 # Isaac Sim 碰撞與摩擦物理模擬
 
-參考來源：https://blog.cavedu.com/2026/12/15/isaac-sim-physics-authoring-collision-friction-en/
+Reference: [https://blog.cavedu.com/2026/12/15/isaac-sim-physics-authoring-collision-friction-en/](https://blog.cavedu.com/2026/12/15/isaac-sim-physics-authoring-collision-friction-en/) — simulation implementation by Li-Ting Chen.
 
 ## 做了什麼
 碰撞形狀檢查、摩擦材料、滑塊停止距離模擬。這是無實機的 Python 模擬／工具版，誠實註明：不連接真實機器人、不使用原文長段落，程式為自行撰寫的最小可跑版本。
