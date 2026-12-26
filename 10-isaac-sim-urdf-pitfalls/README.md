@@ -1,6 +1,6 @@
 # Isaac Sim URDF 五大物理坑檢查器
 
-參考來源：https://blog.cavedu.com/2026/12/12/isaac-sim-cad-urdf-physics-pitfalls-en/
+Reference: [https://blog.cavedu.com/2026/12/12/isaac-sim-cad-urdf-physics-pitfalls-en/](https://blog.cavedu.com/2026/12/12/isaac-sim-cad-urdf-physics-pitfalls-en/) — simulation implementation by Li-Ting Chen.
 
 ## 做了什麼
 URDF 解析：座標軸、單位、質量慣量、碰撞、關節檢查。這是無實機的 Python 模擬／工具版，誠實註明：不連接真實機器人、不使用原文長段落，程式為自行撰寫的最小可跑版本。
