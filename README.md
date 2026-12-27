@@ -16,3 +16,26 @@
 | 09 | （跳過） | 台灣機器人挑戰賽決賽報告 |
 
 每篇含 README、main.py、test_main.py。跑全部測試：`python3 -m unittest discover -s . -p 'test_*.py'`（各資料夾內分別跑亦可）。
+
+
+## Figures
+
+![01 SO-101 sim-to-real (Aetina)](images/01-so101-sim-to-real-aetina.svg)
+
+![02 Reachy Mini conversation](images/02-reachy-mini-conversation.svg)
+
+![03 Microduck prompt-to-ONNX](images/03-microduck-prompt-to-onnx.svg)
+
+![04 SO-101 sim-to-real (AVerMedia)](images/04-so101-sim-to-real-avermedia.svg)
+
+![05 Isaac ROS YOLOv8 + UNet](images/05-isaac-ros-yolov8-unet.svg)
+
+![06 Microduck simulation environment](images/06-microduck-simulation-environment.svg)
+
+![07 Isaac Sim collision & friction](images/07-isaac-sim-collision-friction.svg)
+
+![08 Microduck hardware: three computers](images/08-microduck-hardware-three-computers.svg)
+
+![10 Isaac Sim URDF pitfalls](images/10-isaac-sim-urdf-pitfalls.svg)
+
+個人網站：https://jacksonchen-tw.github.io
